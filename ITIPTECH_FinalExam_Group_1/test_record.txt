@@ -1,0 +1,19 @@
+ITIPTECH FINAL PRACTICAL EXAMINATION - TEST RECORD
+
+Test No. | Program/Feature Tested           | Actual Result | Status
+---------|----------------------------------|---------------|--------
+1        | System information               |               | PASS / FAIL
+2        | SAX parsing                      |               | PASS / FAIL
+3        | DOM parsing                      |               | PASS / FAIL
+4        | XPath queries                    |               | PASS / FAIL
+5        | XSLT transformation              |               | PASS / FAIL
+6        | Backup dry-run                   |               | PASS / FAIL
+7        | Actual backup                    |               | PASS / FAIL
+8        | Duplicate file protection         |               | PASS / FAIL
+9        | Missing XML file handling        |               | PASS / FAIL
+10       | Backup file verification         |               | PASS / FAIL
+11       | Logging                          |               | PASS / FAIL
+
+Notes:
+- Restore the correct XML filename after the missing-file test.
+- Verify at least one backup copy by file size or SHA-256.
