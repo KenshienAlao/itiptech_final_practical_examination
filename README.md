@@ -68,8 +68,8 @@ python3 safe_backup.py
 
 | Done | Task | Details | Output |
 |:---:|---|---|---|
-| - [ ] | Create project folder | Create `ITIPTECH_FinalExam_YourSurname/` with the exact required folders | Correct folder structure |
-| - [ ] | Add supplied XML | Put the given `students.xml` in `Data/` (do not change it) | `Data/students.xml` |
+| - [x] | Create project folder | Create `ITIPTECH_FinalExam_YourSurname/` with the exact required folders | Correct folder structure |
+| - [x] | Add supplied XML | Put the given `students.xml` in `Data/` (do not change it) | `Data/students.xml` |
 | - [ ] | Install dependency | Run `pip install lxml` | `lxml` ready for XPath/XSLT |
 
 ## Group Task Distribution
@@ -82,7 +82,7 @@ python3 safe_backup.py
 
 ## Group 1 Checklist – Setup & Backup
 
-- [ ] Create/check required folder structure
+- [x] Create/check required folder structure
 - [ ] Make `system_info.py` show: OS name, OS version/release, machine architecture, Python version, current user, current working directory
 - [ ] Check required paths using `pathlib`
 - [ ] Auto-create `Reports/` if missing
@@ -97,13 +97,13 @@ python3 safe_backup.py
 
 ## Group 2 Checklist – XML Parsing & XPath
 
-- [ ] Make `sax_reader.py` using `xml.sax`
-- [ ] Read student `id`, `program`, `name`, and `grade`
-- [ ] Handle SAX text buffering correctly
-- [ ] Display all 6 student records in SAX output
-- [ ] Make `dom_reader.py` using `xml.dom.minidom`
-- [ ] Use namespace-aware `getElementsByTagNameNS()` with `http://example.edu/ipt1`
-- [ ] Display all 6 student records and total count in DOM output
+- [x] Make `sax_reader.py` using `xml.sax`
+- [x] Read student `id`, `program`, `name`, and `grade`
+- [x] Handle SAX text buffering correctly
+- [ ] Display all 6 student records in SAX output (needs verification/fix)
+- [x] Make `dom_reader.py` using `xml.dom.minidom`
+- [x] Use namespace-aware `getElementsByTagNameNS()` with `http://example.edu/ipt1`
+- [ ] Display all 6 student records and total count in DOM output (needs verification)
 - [ ] Make `xpath_report.py` using `lxml.etree`
 - [ ] Get all student IDs and names
 - [ ] Get all BSIT students
